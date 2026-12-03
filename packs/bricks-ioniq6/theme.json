@@ -5,7 +5,7 @@
   "github": "supersuave",
   "version": "1.0",
   "description": "Building brick inspired Ioniq 6 theme",
-  "brand": ["hyundai"],
+  "brands": ["hyundai"],
   "light": false,
   "colors": {
     "background": ["#090C18", "#10162B", "#1B2242", "#0D1122"],
