@@ -19,5 +19,13 @@
   "wallpaper": "wallpaper.jpg",
   "icons": "icons",
   "boot_video": "boot.mp4",
-  "shutdown_video": "shutdown.mp4"
+  "shutdown_video": "shutdown.mp4",
+  "font": {
+      "name": "Exo 2",
+      "license": "OFL-1.1",
+      "license_file": "fonts/OFL.txt",
+      "regular": "fonts/Exo2-Regular.ttf",
+      "semibold": "fonts/Exo2-SemiBold.ttf",
+      "bold": "fonts/Exo2-Bold.ttf"
+    }
 }
